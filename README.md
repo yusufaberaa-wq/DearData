@@ -1,10 +1,12 @@
-# Dear Data – Creative Coding
+# Dear Data 100 – My Daily Steps
 
-A Processing sketch that shows a personal data set collected over time.
+A Processing sketch that shows my daily step count, taken from Apple Health on my iPhone.
 
-- **Data:** `data/data.csv` (`date,value,category`)
-- **Visual:** each observation is a dot on a sunflower spiral. The first observation is at the centre, and later ones spiral outwards. Size shows the value, and colour shows the category. Hover over a dot to see its details.
-- **Run:** open `DearData.pde` in Processing and press Run.
+- **Data:** `data/data.csv`, one row per day (`date,value`), oldest first.
+- **Code:** each row becomes a `Day` object (the `Day` tab). The object stores the date and step count and draws itself.
+- **Encoding:** dot size shows steps, colour shows the day of the week, and a ring means I hit 10,000 steps that day.
+- **Views:** press SPACE to switch between a sunflower spiral (time grows outwards from the centre) and a calendar grid (one row per week). Press R to replay the days appearing in order. Hover over a dot to see the details for that day.
 
 ## Log
-- 2026-11-04: first version of the sketch and the first data: 30 days of Apple Health steps (5 Oct – 3 Nov 2026)
+- 2026-11-04: first sketch and 30 days of data (5 Oct – 3 Nov)
+- 2026-12-09: rebuilt around a `Day` class, added calendar view, goal rings and replay animation
